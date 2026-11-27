@@ -118,17 +118,8 @@
                 <ComboBox x:Name="StatusComboBox"
                           Height="32"
                           FontSize="14"
-                          SelectedIndex="0"
                           ToolTip="Фильтр заявок по статусу"
-                          SelectionChanged="StatusComboBox_SelectionChanged">
-
-                    <ComboBoxItem Content="Все"/>
-                    <ComboBoxItem Content="Новая"/>
-                    <ComboBoxItem Content="В работе"/>
-                    <ComboBoxItem Content="Выполнена"/>
-                    <ComboBoxItem Content="Отклонена"/>
-
-                </ComboBox>
+                          SelectionChanged="StatusComboBox_SelectionChanged" />
 
             </StackPanel>
 

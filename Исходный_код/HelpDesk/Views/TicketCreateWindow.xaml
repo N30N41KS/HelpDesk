@@ -34,25 +34,7 @@
         <ComboBox x:Name="CategoryComboBox"
                   Grid.Row="3"
                   Height="35"
-                  FontSize="14"
-                  SelectedIndex="0">
-
-            <ComboBoxItem Content="Выберите категорию"
-                          IsEnabled="False"/>
-
-            <ComboBoxItem Content="Оборудование"/>
-
-            <ComboBoxItem Content="Программное обеспечение"/>
-
-            <ComboBoxItem Content="Сеть"/>
-
-            <ComboBoxItem Content="Учётная запись"/>
-
-            <ComboBoxItem Content="Периферия"/>
-
-            <ComboBoxItem Content="Другое"/>
-
-        </ComboBox>
+                  FontSize="14" />
 
         <TextBlock Grid.Row="5"
                    Text="Описание проблемы"
@@ -74,16 +56,7 @@
         <ComboBox x:Name="PriorityComboBox"
                   Grid.Row="9"
                   Height="35"
-                  FontSize="14"
-                  SelectedIndex="1">
-
-            <ComboBoxItem Content="Низкий"/>
-
-            <ComboBoxItem Content="Средний"/>
-
-            <ComboBoxItem Content="Высокий"/>
-
-        </ComboBox>
+                  FontSize="14" />
 
         <StackPanel Grid.Row="11"
                     Orientation="Horizontal"
